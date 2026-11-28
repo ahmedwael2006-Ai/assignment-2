@@ -1,0 +1,26 @@
+CSE233 - Assignment 2
+Ahmed Wael Magdy Zein Elabdeen
+
+1. process_creation.c
+fork() makes a new child process. It returns 0 in the child, the child's PID
+in the parent, and -1 if it fails. So the parent and child each print their own PID.
+
+2. file1.c and file2.c
+file1.c has hello() and file2.c calls it in main. The linker joins them into one program.
+If I change the text in file1.c and compile again, the output changes.
+
+3. simple_program.c
+It just prints a line. ldd shows the shared libraries it loads: libc.so.6
+(and linux-vdso.so.1 and ld-linux).
+
+4. Shell
+sleep 300 &  ->  jobs  ->  ps aux | grep sleep  ->  kill <PID>
+kill -STOP <PID> pauses it, kill -CONT <PID> resumes it.
+
+Makefile: make builds the programs, make run runs them.
+
+Linker: takes the object files and libraries and links them into one executable file.
+
+Loader: loads the executable file into memory so it can run.
+
+Source Code -> Translator -> Object Code -> Linker -> Executable file -> Loader -> Memory
